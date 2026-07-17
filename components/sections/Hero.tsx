@@ -6,7 +6,7 @@ export default function Hero() {
             Preparación BUAP e IPN
         </p>
 
-        <h1 className="mb-6 text-7xl font-bold leading-tight">
+        <h1 className="text-5xl font-bold leading-tight md:text-7xl">
             Prepárate para ingresar a la universidad de tus sueños.
         </h1>
 
@@ -16,13 +16,21 @@ export default function Hero() {
         </p>
 
         <div className="flex gap-4">
-            <button className="rounded-xl bg-blue-600 px-6 py-3 text-white">
-            Inscribirme
-            </button>
+            <a
+              href="https://wa.me/5215663732054?text=Hola,%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20los%20cursos%20de%20preparaci%C3%B3n%20de%20Sigmatik."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-xl bg-blue-600 px-6 py-3 text-white transition hover:bg-blue-700"
+            >
+              Inscribirme
+            </a>
 
-            <button className="rounded-xl border border-gray-600 px-6 py-3">
-            Ver cursos
-            </button>
+            <a
+              href="#courses"
+              className="rounded-xl border border-white px-6 py-3 transition hover:bg-white hover:text-black"
+            >
+              Ver cursos
+            </a>
         </div>
     </div>
 

@@ -1,6 +1,11 @@
 import Navbar from "../components/layout/Navbar";
 import Hero from "../components/sections/Hero";
 import Stats from "../components/sections/Stats";
+import Features from "../components/sections/Features";
+import Courses from "../components/sections/Courses";
+import Methodology from "../components/sections/Methodology";
+import Testimonials from "../components/sections/Testimonials";
+import Footer from "../components/layout/Footer";
 
 export default function Home() {
   return (
@@ -8,12 +13,12 @@ export default function Home() {
       <Navbar />
       <Hero />
       <Stats />
-
-      <section className="flex h-[80vh] items-center justify-center">
-        <h1 className="text-6xl font-bold">
-          Bienvenido a Sigmatik 🚀
-        </h1>
-      </section>
+      <Features />
+      <Courses />
+      <Methodology />
+      <Testimonials />
+      <Footer />
+      
     </main>
   );
 }
